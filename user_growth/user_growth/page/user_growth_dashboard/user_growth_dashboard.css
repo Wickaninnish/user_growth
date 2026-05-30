@@ -1,0 +1,129 @@
+.user-growth-dashboard {
+    padding: 20px;
+    background: #1a1a2e;
+    min-height: 100vh;
+    color: #e0e0e0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+/* Hide navbar and sidebar for full-screen effect */
+.page-container[data-page="user-growth-dashboard"] .page-head {
+    background: #16213e;
+    border-bottom: 1px solid #0f3460;
+}
+
+/* KPI Section */
+.kpi-section {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.kpi-card {
+    background: linear-gradient(135deg, #16213e 0%, #0f3460 100%);
+    border-radius: 12px;
+    padding: 24px;
+    text-align: center;
+    border: 1px solid #1a3a5c;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+    transition: transform 0.3s ease;
+}
+
+.kpi-card:hover {
+    transform: translateY(-3px);
+}
+
+.kpi-value {
+    font-size: 36px;
+    font-weight: 700;
+    color: #00d4ff;
+    margin-bottom: 8px;
+    text-shadow: 0 0 10px rgba(0, 212, 255, 0.3);
+}
+
+.kpi-card:nth-child(2) .kpi-value {
+    color: #00e676;
+}
+
+.kpi-card:nth-child(3) .kpi-value {
+    color: #ff5252;
+}
+
+.kpi-card:nth-child(4) .kpi-value {
+    color: #ffab40;
+}
+
+.kpi-label {
+    font-size: 14px;
+    color: #8899aa;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* Charts Section */
+.charts-section {
+    margin-top: 20px;
+}
+
+.chart-container {
+    background: linear-gradient(135deg, #16213e 0%, #0f3460 100%);
+    border-radius: 12px;
+    padding: 24px;
+    margin-bottom: 20px;
+    border: 1px solid #1a3a5c;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+}
+
+.chart-title {
+    color: #e0e0e0;
+    font-size: 16px;
+    font-weight: 600;
+    margin-bottom: 16px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid #1a3a5c;
+}
+
+.chart-full {
+    width: 100%;
+}
+
+.chart-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.chart-half {
+    width: 100%;
+}
+
+/* Frappe Chart overrides for dark theme */
+.user-growth-dashboard .frappe-chart .chart-legend {
+    color: #e0e0e0;
+}
+
+.user-growth-dashboard .frappe-chart text {
+    fill: #8899aa;
+}
+
+.user-growth-dashboard .frappe-chart .axis line,
+.user-growth-dashboard .frappe-chart .axis .domain {
+    stroke: #2a3a5c;
+}
+
+/* Responsive */
+@media (max-width: 1200px) {
+    .kpi-section {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .chart-row {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 768px) {
+    .kpi-section {
+        grid-template-columns: 1fr;
+    }
+}

@@ -1,0 +1,17 @@
+include MANIFEST.in
+include requirements.txt
+include *.json
+include *.md
+include *.py
+include *.txt
+recursive-include user_growth *.css
+recursive-include user_growth *.csv
+recursive-include user_growth *.html
+recursive-include user_growth *.ico
+recursive-include user_growth *.js
+recursive-include user_growth *.json
+recursive-include user_growth *.md
+recursive-include user_growth *.png
+recursive-include user_growth *.py
+recursive-include user_growth *.svg
+recursive-include user_growth *.txt
